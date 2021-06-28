@@ -1,3 +1,13 @@
 **BILL OF MATERIALS**
-|SI NO|PARTNAME|MATERIAL WITH WHICH PART IS MADE UP OF|DESCRIPTION ABOUT PART|
-|-----|--------|--------------------------------------|----------------------|
+|SI NO|PARTNAME|MATERIAL WITH WHICH PART IS MADE UP OF|QUANTITY REQUIRED|SPECIFICATIONS|
+|-----|--------|--------------------------------------|-----------------|--------------|
+|1|Bread board|-|1|-|
+|2|Microcontroller|arduino mega|1|At 2560|
+|3|wheel|acrylic sheet|4|material of least corrosion|
+|4|Gear motor|-|4||
+|5|Led||1||
+|6|Base|arcrylic sheet||material of least corrosion|
+|7|battery|
+|8|speaker||2|5v-8ohmm and8v 8ohm|
+|9|ultrasonic sensor||1|5v-2mA|
+|10|cells|
