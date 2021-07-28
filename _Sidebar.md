@@ -7,7 +7,7 @@
 |4|Gear motor|-|4|12v-300mA|
 |5|Led||1||
 |6|Base|Foam sheet||material of least corrosion|
-|7|battery||1||
+|7|battery||2||
 |8|speaker||2|5v-8ohmm and8v 8ohm|
 |9|ultrasonic sensor||1|5v-2mA|
 |10|cells|
