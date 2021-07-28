@@ -11,4 +11,4 @@
 |8|speaker||2|5v-8ohmm and8v 8ohm|
 |9|ultrasonic sensor||1|5v-2mA|
 |10|cells|
-|11|servo meter||1|5v-2mA|
+
